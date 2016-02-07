@@ -1,3 +1,3 @@
 Welcome to the test-repo wiki!
 
-[Go to my test page](My\ Test\ Wiki\ Page.md)
+[Go to my test page](My-Test-Wiki-Page.md)
