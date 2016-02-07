@@ -3,4 +3,4 @@ Welcome to the test-repo wiki!
 [Go to my test page](My-Test-Wiki-Page)
 
 
-![European stonechat](European_stonechat.jpg)
+![European stonechat](wiki/European_stonechat.jpg)
